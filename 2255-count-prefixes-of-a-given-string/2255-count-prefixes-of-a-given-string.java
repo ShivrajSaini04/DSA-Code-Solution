@@ -2,8 +2,8 @@ class Solution {
     public int countPrefixes(String[] words, String s) {
         int count = 0;
 
-        for (String word : words) {
-            if (s.startsWith(word)) {
+        for (int i=0; i<words.length; i++) {
+            if (s.startsWith(words[i])) {
                 count++;
             }
         }
