@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2395-find-subarrays-with-equal-sum](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2606-find-the-substring-with-maximum-cost](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2606-find-the-substring-with-maximum-cost) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2869-minimum-operations-to-collect-elements](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2869-minimum-operations-to-collect-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2301-match-substring-after-replacement) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2606-find-the-substring-with-maximum-cost](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2606-find-the-substring-with-maximum-cost) |
 | [2869-minimum-operations-to-collect-elements](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2869-minimum-operations-to-collect-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -353,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2606-find-the-substring-with-maximum-cost](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2606-find-the-substring-with-maximum-cost) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -478,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/1872-stone-game-viii) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2606-find-the-substring-with-maximum-cost](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2606-find-the-substring-with-maximum-cost) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
