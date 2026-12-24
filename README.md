@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0146-lru-cache) |
 | [0242-valid-anagram](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0560-subarray-sum-equals-k) |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0383-ransom-note) |
 | [1267-count-servers-that-communicate](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/1267-count-servers-that-communicate) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0383-ransom-note](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0449-serialize-and-deserialize-bst](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0449-serialize-and-deserialize-bst) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0599-minimum-index-sum-of-two-lists) |
