@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0835-image-overlap](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0835-image-overlap) |
 | [0848-shifting-letters](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0848-shifting-letters) |
 | [0877-stone-game](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0877-stone-game) |
+| [0962-maximum-width-ramp](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0962-maximum-width-ramp) |
 | [0994-rotting-oranges](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0295-find-median-from-data-stream](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0295-find-median-from-data-stream) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0962-maximum-width-ramp](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0962-maximum-width-ramp) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0678-valid-parenthesis-string) |
 | [0901-online-stock-span](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0962-maximum-width-ramp](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0962-maximum-width-ramp) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/1096-brace-expansion-ii) |
@@ -312,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0496-next-greater-element-i) |
 | [0901-online-stock-span](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0901-online-stock-span) |
+| [0962-maximum-width-ramp](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/0962-maximum-width-ramp) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2104-sum-of-subarray-ranges](https://github.com/ShivrajSaini04/DSA-Code-Solution/tree/master/2104-sum-of-subarray-ranges) |
 ## String
